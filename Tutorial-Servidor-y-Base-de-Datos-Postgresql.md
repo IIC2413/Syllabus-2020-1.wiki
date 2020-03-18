@@ -22,7 +22,7 @@ Este comando les pedirá su clave actual y su clave nueva dos veces. Si es su pr
 
 ## Subir archivos del proyecto al servidor (Entregas 1 a 5)
 
-**OJO: Deben coordinarse con su compañero de grupo para no subir archivos al mismo tiempo y sobrescribirse mutuamente.**
+**OJO: Deben coordinarse con su compañero de grupo para no subir archivos al mismo tiempo y sobrescribirse mutuamente. O bien, pueden utilizar un repositorio para trabajar concurrentemente**
 
 Aquí explicaré dos formas de subir y bajar los archivos desde y hacia el servidor, una es sencilla, usando una interfaz gráfica como FileZilla y otra un poco más compleja, con el comando `scp`, para quienes prefieren usar la terminal UNIX/PUTTY. Ustedes pueden elegir cual usar, bajo su responsabilidad, son formas distintas de hacer lo mismo.
 
