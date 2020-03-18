@@ -86,7 +86,7 @@ scp  -r  grupoXX@codd.ing.puc.cl:~/Sites/Entrega3/  .
 - el comando `ls` sirve para listar el directorio actual
 
 ## Organización del servidor y URL
-
+* Cada enunciado tendrá instrucciones específicas sobre el lugar en que se deben subir los archivos y reportes PDF.
 * Sus próximas entregas consisten en presentar consultas en un sitio web, y luego ir añadiendo funcionalidades. Se ingresará a las consultas desde la dirección http://codd.ing.puc.cl/~grupoXX/. Esta ruta mostrará todo lo que tengan dentro de la carpeta **Sites**.
 * Se recomienda que su proyecto se suba directamente dentro de la carpeta `Sites`. De esta forma, si suben un `archivo.php` en `/grupoXX/Sites/`, podrán visualizarlo en la siguiente dirección: http://codd.ing.puc.cl/~grupoXX/archivo.php
 
