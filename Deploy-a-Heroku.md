@@ -98,4 +98,4 @@ Finalmente, nuestra aplicación está operativa!
 
 * Pueden administrar su aplicación desde el [Dashboard](https://dashboard.heroku.com/apps) de Heroku.
 
-* Los archivos de esta aplicación están [aquí](https://github.com/IIC2413/Syllabus-2019-2/tree/master/Ayudant%C3%ADas/heroku-tutorial-app)
+* Los archivos de esta aplicación están [aquí]()
