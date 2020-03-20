@@ -6,16 +6,16 @@
     * [Organización de carpetas](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#organizaci%C3%B3n-del-servidor)
     * [Ruta de la aplicación web](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#ruta-de-la-aplicaci%C3%B3n-web-hosteada-en-el-servidor)
 
+* Subir archivos al servidor (**importante**)
+    * [Introducción al dilema](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#el-dilema)
+    * [Opción 1: Utilizar un repositorio de git](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#utilizar-un-repositorio-de-git)
+    * [Opción 2: No utilizar un repositorio](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#no-utilizar-un-repositorio)
+
 * Base de Datos (Postgresql)
     * [Ingresar](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#ingresar-al-dbms-postgres)
     * [Cambio de contraseña](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#cambio-de-clave-postgres)
     * [Comandos](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#sintaxis-en-postgres)
     * [Importar datos](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#importar-datos-en-postgres)
-
-* Subir archivos al servidor (**importante**)
-    * [Introducción al dilema](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#el-dilema)
-    * [Opción 1: Utilizar un repositorio de git](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#utilizar-un-repositorio-de-git)
-    * [Opción 2: No utilizar un repositorio](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#no-utilizar-un-repositorio)
 
 ## Servidor del curso
 
