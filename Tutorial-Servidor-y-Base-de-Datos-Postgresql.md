@@ -136,6 +136,8 @@ Existen 2 tipos de comandos:
 - los que son propios del DBMS y sirven para administrar el sistema. Estos comienzan con ' \ ' y no terminan con ' ; '. Por ejemplo: ```\dt```
 - los que son típicos de SQL y que sirven para administrar las tablas. Estos deben terminar con ' ; ' Por ejemplo: ```SELECT * FROM Tabla;```
 
+Para más información pueden consultar la [documentación oficial](https://www.postgresql.org/docs/10/index.html).
+
 ## Importar datos en Postgres
 Para ello pueden utilizar el siguiente comando
 ``` SQL
