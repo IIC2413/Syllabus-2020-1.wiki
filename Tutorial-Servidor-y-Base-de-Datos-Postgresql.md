@@ -47,7 +47,7 @@ Este comando les pedirá su clave actual y su clave nueva dos veces. Si es su pr
 
 * Cada enunciado tendrá instrucciones específicas sobre el lugar en que se deben subir los archivos y reportes PDF. Estas deben ser respetadas sin importar lo que diga este tutorial.
 * Como regla general, los reportes PDF deben entregarse en una carpeta de nombre `EntregaX` ubicada dentro de su carpeta de usuario.
-* El _homepage_ de su aplicación web (es decir, el archivo `index.php`) debe encontrarse inmediatamente dentro de la carpeta `Sites`.
+* El _homepage_ de su aplicación web (es decir, el archivo `index.php`) debe encontrarse inmediatamente dentro de la carpeta `Sites`. Todos los demás archivos de su app pueden organizarlos como quieran.
 
 ### Ruta de la aplicación web hosteada en el servidor
 
