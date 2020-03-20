@@ -1,3 +1,8 @@
+# Índice
+[conexión al servidor](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#)
+b
+c
+
 ## Conexión con el servidor
 El servidor está ubicado en `codd.ing.puc.cl`
 
