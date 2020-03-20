@@ -3,6 +3,7 @@
 * Servidor del curso
     * [Conexión](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#conexi%C3%B3n-con-el-servidor)
     * [Cambio de contraseña](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#cambio-de-clave-del-usuario)
+    * [Organización de carpetas](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#organizaci%C3%B3n-del-servidor-y-url)
 
 * Base de Datos (Postgresql)
     * [Ingresar](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#ingresar-al-dbms-postgres)
@@ -40,6 +41,17 @@ Una vez que ingresen al servidor usando `ssh` ya sea con la consola o Putty (Las
 passwd
 ```
 Este comando les pedirá su clave actual y su clave nueva dos veces. Si es su primera vez usando una consola, no se asusten si al escribir no les salen asteriscos para la contraseña, eso es normal. 
+
+### Organización del servidor
+
+* Cada enunciado tendrá instrucciones específicas sobre el lugar en que se deben subir los archivos y reportes PDF. Estas deben ser respetadas sin importar lo que diga este tutorial.
+* Como regla general, los reportes PDF deben entregarse en una carpeta de nombre `EntregaX` ubicada dentro de su carpeta de usuario.
+* El _homepage_ de su aplicación web (es decir, el archivo `index.php`) debe encontrarse inmediatamente dentro de la carpeta `Sites`.
+
+### Ruta de la aplicación web hosteada en el servidor
+
+* Sus próximas entregas consisten en presentar consultas en un sitio web, y luego ir añadiendo funcionalidades. Se ingresará a la aplicación desde la dirección http://codd.ing.puc.cl/~grupoXX/index.php. Esta ruta mostrará el contenido del archivo `index.php` que se encuentre directamente dentro de la carpeta `Sites`.
+* Deben respetar la regla anterior para que su proyecto pueda ser corregido.
 
 ## Subir archivos al Servidor
 lalalala
@@ -112,11 +124,6 @@ scp  -r  grupoXX@codd.ing.puc.cl:~/Sites/Entrega3/  .
 - El `.` significa que el destino es el directorio actual.
 - `~` es un abreviación de `/home/GrupoXX`
 - el comando `ls` sirve para listar el directorio actual
-
-### Organización del servidor y URL
-* Cada enunciado tendrá instrucciones específicas sobre el lugar en que se deben subir los archivos y reportes PDF.
-* Sus próximas entregas consisten en presentar consultas en un sitio web, y luego ir añadiendo funcionalidades. Se ingresará a las consultas desde la dirección http://codd.ing.puc.cl/~grupoXX/. Esta ruta mostrará todo lo que tengan dentro de la carpeta **Sites**.
-* Se recomienda que su proyecto se suba directamente dentro de la carpeta `Sites`. De esta forma, si suben un `archivo.php` en `/grupoXX/Sites/`, podrán visualizarlo en la siguiente dirección: http://codd.ing.puc.cl/~grupoXX/archivo.php
 
 ## Base de Datos
 
