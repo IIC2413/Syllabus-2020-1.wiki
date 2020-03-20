@@ -15,8 +15,11 @@
     * [Opción 1: Utilizar un repositorio de git](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#utilizar-un-repositorio-de-git)
     * [Opción 2: No utilizar un repositorio](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#no-utilizar-un-repositorio)
 
-## Conexión con el servidor
-El servidor está ubicado en `codd.ing.puc.cl`
+## Servidor del curso
+
+### Conexión con el servidor
+
+El servidor está ubicado en `codd.ing.puc.cl`.
 
 Para acceder necesitamos un cliente SSH. En el caso de Unix o Mac podemos simplemente usar la terminal. Para Windows antiguos necesitamos un cliente, y recomendamos el uso de [Putty](https://www.putty.org/). Para Windows modernos sirve la PowerShell.
 
@@ -30,27 +33,28 @@ Nuevamente, en los ejemplos sería `grupo2` o `grupo37`.
 
 Una vez establecida la conexión, podrán navegar usando comandos de terminal Unix. Recomendamos leer algún tutorial si no estás familiarizado con estos. Y **¡por favor cambiar la contraseña!**
 
-## Cambio de clave del Usuario
+### Cambio de clave del Usuario
+
 Una vez que ingresen al servidor usando `ssh` ya sea con la consola o Putty (Las nuevas versiones de Windows 10 traen ssh por defecto, lo pueden usar directamente desde PowerShell), deberían cambiar su contraseña para evitar el ingreso de usuarios malintencionados. Para ello deben utilizar:
 ```bash
 passwd
 ```
 Este comando les pedirá su clave actual y su clave nueva dos veces. Si es su primera vez usando una consola, no se asusten si al escribir no les salen asteriscos para la contraseña, eso es normal. 
 
-## Subir archivos del proyecto al servidor (Entregas 1 a 5)
+## Subir archivos al Servidor
 lalalala
 
 ### El Dilema
 
-### Utilizar un Repositorio de Git
+### Opción 1: Utilizar un Repositorio de Git
 
-### No utilizar un repositorio
+### Opción 2: No utilizar un repositorio
 
 **OJO: Deben coordinarse con su compañero de grupo para no subir archivos al mismo tiempo y sobrescribirse mutuamente. O bien, pueden utilizar un repositorio para trabajar concurrentemente**
 
 Aquí explicaré dos formas de subir y bajar los archivos desde y hacia el servidor, una es sencilla, usando una interfaz gráfica como FileZilla y otra un poco más compleja, con el comando `scp`, para quienes prefieren usar la terminal UNIX/PUTTY. Ustedes pueden elegir cual usar, bajo su responsabilidad, son formas distintas de hacer lo mismo.
 
-### Vía FileZilla (Fácil)
+#### Opción 2.1: Vía FileZilla (Fácil)
 ![Captura de pantalla de 2019-03-19 20-22-26](https://user-images.githubusercontent.com/26146850/54648561-81c83c00-4a85-11e9-8e78-d2c2bc8a125d.png)
 
 Esta es la interfaz de Filezilla luego de la descarga e instalación. El sector izquierdo corresponde a los directorios y archivos en su computador, mientras que el lado derecho corresponderá al servidor. 
@@ -72,7 +76,7 @@ La transferencia de archivos es bidireccional y para ello pueden arrastrar los a
 
 Una vez que terminen y quieran desconectarse, solo tienen que apretar el botón que se resalta en la última imagen (en la parte superior).
 
-### Vía Terminal con el comando SCP (Díficil)
+#### Opción 2.2: Vía Terminal con el comando SCP (Díficil)
 Los usuarios de Windows pueden ocupar el comando `pscp` en lugar de `scp,` el que se instala automáticamente junto con Putty.
 
 En los demás sistemas operativos los archivos y carpetas se pueden copiar desde y hacia el servidor utilizando la siguiente sintaxis:
@@ -109,13 +113,14 @@ scp  -r  grupoXX@codd.ing.puc.cl:~/Sites/Entrega3/  .
 - `~` es un abreviación de `/home/GrupoXX`
 - el comando `ls` sirve para listar el directorio actual
 
-## Organización del servidor y URL
+### Organización del servidor y URL
 * Cada enunciado tendrá instrucciones específicas sobre el lugar en que se deben subir los archivos y reportes PDF.
 * Sus próximas entregas consisten en presentar consultas en un sitio web, y luego ir añadiendo funcionalidades. Se ingresará a las consultas desde la dirección http://codd.ing.puc.cl/~grupoXX/. Esta ruta mostrará todo lo que tengan dentro de la carpeta **Sites**.
 * Se recomienda que su proyecto se suba directamente dentro de la carpeta `Sites`. De esta forma, si suben un `archivo.php` en `/grupoXX/Sites/`, podrán visualizarlo en la siguiente dirección: http://codd.ing.puc.cl/~grupoXX/archivo.php
 
+## Base de Datos
 
-## Ingresar al DBMS Postgres
+### Ingresar al DBMS Postgres
 
 Una vez dentro del servidor, pueden ejecutar el siguiente comando para ingresar a su base de datos:
 ```bash
@@ -123,7 +128,8 @@ psql
 ```
 Se les pedirá una contraseña, que en principio es la misma que utilizaron para ingresar al servidor por primera vez ('grupoXX'). Se sugiere que también la cambien para evitar accesos no autorizados. 
 
-## Cambio de clave Postgres
+### Cambio de clave Postgres
+
 Una vez dentro de la terminal de postgres, pueden ejecutar:
 ``` SQL
 ALTER USER <grupoXX> ENCRYPTED PASSWORD 'newpassword';
@@ -134,14 +140,16 @@ ALTER ROLE
 ```
 Con eso esta listo el cambio de clave.
 
-## Sintaxis en Postgres
+### Sintaxis en Postgres
+
 Existen 2 tipos de comandos: 
 - los que son propios del DBMS y sirven para administrar el sistema. Estos comienzan con ' \ ' y no terminan con ' ; '. Por ejemplo: ```\dt```
 - los que son típicos de SQL y que sirven para administrar las tablas. Estos deben terminar con ' ; ' Por ejemplo: ```SELECT * FROM Tabla;```
 
 Para más información pueden consultar la [documentación oficial](https://www.postgresql.org/docs/10/index.html).
 
-## Importar datos en Postgres
+### Importar datos en Postgres
+
 Para ello pueden utilizar el siguiente comando
 ``` SQL
 \COPY nombre_tabla from 'relative/path/to/file.csv' DELIMITER ',' CSV HEADER
