@@ -3,7 +3,8 @@
 * Servidor del curso
     * [Conexión](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#conexi%C3%B3n-con-el-servidor)
     * [Cambio de contraseña](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#cambio-de-clave-del-usuario)
-    * [Organización de carpetas](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#organizaci%C3%B3n-del-servidor-y-url)
+    * [Organización de carpetas](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#organizaci%C3%B3n-del-servidor)
+    * [Ruta de la aplicación web](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#ruta-de-la-aplicaci%C3%B3n-web-hosteada-en-el-servidor)
 
 * Base de Datos (Postgresql)
     * [Ingresar](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#ingresar-al-dbms-postgres)
