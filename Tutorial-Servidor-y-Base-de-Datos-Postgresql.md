@@ -10,6 +10,10 @@
     * [Comandos](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#sintaxis-en-postgres)
     * [Importar datos](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#importar-datos-en-postgres)
 
+* Subir archivos al servidor (**importante**)
+    * [Opción 1: Utilizar un repositorio de git]()
+    * [Opción 2: No utilizar un repositorio]()
+
 ## Conexión con el servidor
 El servidor está ubicado en `codd.ing.puc.cl`
 
@@ -33,6 +37,11 @@ passwd
 Este comando les pedirá su clave actual y su clave nueva dos veces. Si es su primera vez usando una consola, no se asusten si al escribir no les salen asteriscos para la contraseña, eso es normal. 
 
 ## Subir archivos del proyecto al servidor (Entregas 1 a 5)
+lalalala
+
+## Utilizar un Repositorio de Git
+
+## No utilizar un repositorio
 
 **OJO: Deben coordinarse con su compañero de grupo para no subir archivos al mismo tiempo y sobrescribirse mutuamente. O bien, pueden utilizar un repositorio para trabajar concurrentemente**
 
