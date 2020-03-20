@@ -11,7 +11,7 @@
     * [Importar datos](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#importar-datos-en-postgres)
 
 * Subir archivos al servidor (**importante**)
-    * [Introducción al dilema]()
+    * [Introducción al dilema](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#el-dilema)
     * [Opción 1: Utilizar un repositorio de git](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#utilizar-un-repositorio-de-git)
     * [Opción 2: No utilizar un repositorio](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#no-utilizar-un-repositorio)
 
@@ -40,11 +40,11 @@ Este comando les pedirá su clave actual y su clave nueva dos veces. Si es su pr
 ## Subir archivos del proyecto al servidor (Entregas 1 a 5)
 lalalala
 
-## El Dilema
+### El Dilema
 
-## Utilizar un Repositorio de Git
+### Utilizar un Repositorio de Git
 
-## No utilizar un repositorio
+### No utilizar un repositorio
 
 **OJO: Deben coordinarse con su compañero de grupo para no subir archivos al mismo tiempo y sobrescribirse mutuamente. O bien, pueden utilizar un repositorio para trabajar concurrentemente**
 
