@@ -55,24 +55,28 @@ Este comando les pedirá su clave actual y su clave nueva dos veces. Si es su pr
 * Deben respetar la regla anterior para que su proyecto pueda ser corregido.
 
 ## Subir archivos al Servidor
-lalalala
 
-### El Dilema
+### Introducción
+
+En este proyecto es posible ocupar un repositorio para el control de cambios. Requiere un poco de configuración adicional, pero les permitirá trabajar de forma concurrente sin perder información.
+
+A continuación se presentan ambas opciones.
 
 ### Opción 1: Utilizar un Repositorio de Git
 
 ### Opción 2: No utilizar un repositorio
 
-**OJO: Deben coordinarse con su compañero de grupo para no subir archivos al mismo tiempo y sobrescribirse mutuamente. O bien, pueden utilizar un repositorio para trabajar concurrentemente**
+Esta opción tiene la desventaja de que si 2 o más integrantes suben al servidor la carpeta completa del proyecto, sobrescribirán los cambios del otro y perderán el trabajo realizado. Si aún desean tomarla, deben tener una excelente coordinación.
 
-Aquí explicaré dos formas de subir y bajar los archivos desde y hacia el servidor, una es sencilla, usando una interfaz gráfica como FileZilla y otra un poco más compleja, con el comando `scp`, para quienes prefieren usar la terminal UNIX/PUTTY. Ustedes pueden elegir cual usar, bajo su responsabilidad, son formas distintas de hacer lo mismo.
+Aquí hay otras 2 opciones para subir y bajar los archivos desde y hacia el servidor. La primera es más sencilla, ya que se utiliza la interfaz gráfica FileZilla, mientras que la otra es más compleja, ya que se utiliza la terminal. Son formas distintas de hacer lo mismo.
 
-#### Opción 2.1: Vía FileZilla (Fácil)
+#### Opción 2.1: Vía FileZilla
+
 ![Captura de pantalla de 2019-03-19 20-22-26](https://user-images.githubusercontent.com/26146850/54648561-81c83c00-4a85-11e9-8e78-d2c2bc8a125d.png)
 
-Esta es la interfaz de Filezilla luego de la descarga e instalación. El sector izquierdo corresponde a los directorios y archivos en su computador, mientras que el lado derecho corresponderá al servidor. 
+Esta es la interfaz de Filezilla luego de descargarlo e instalarlo. El sector izquierdo corresponde a los directorios y archivos en su computador, mientras que el lado derecho corresponde al servidor. 
 
-En la parte superior hay entradas para servidor, usuario, contraseña y puerto. Deben rellenarlas con los siguientes datos para conectarse:
+En la parte superior hay campos para completar con servidor, usuario, contraseña y puerto. Deben rellenarlas con los siguientes datos para conectarse:
 ```
 servidor: codd.ing.puc.cl
 user: grupoXX
@@ -83,16 +87,17 @@ También existe la posibilidad de guardar esta conexión para luego ingresar con
 
 ![Captura de pantalla de 2019-03-19 20-23-05](https://user-images.githubusercontent.com/26146850/54648694-fd29ed80-4a85-11e9-988b-4663e5585421.png)
 
-La transferencia de archivos es bidireccional y para ello pueden arrastrar los archivos o hacerles doble click. También es posible mover, renombrar o eliminar archivos y carpetas en el servidor. 
+La transferencia de archivos es bidireccional y para ello pueden arrastrar los archivos o hacerles doble click. También es posible mover, renombrar o eliminar archivos y carpetas en el servidor.
 
 ![Captura de pantalla de 2019-03-19 20-24-20](https://user-images.githubusercontent.com/26146850/54648845-87725180-4a86-11e9-9475-8c9f85129baa.png)
 
-Una vez que terminen y quieran desconectarse, solo tienen que apretar el botón que se resalta en la última imagen (en la parte superior).
+Una vez que terminen y quieran desconectarse, solo deben cerrar la aplicación.
 
-#### Opción 2.2: Vía Terminal con el comando SCP (Díficil)
-Los usuarios de Windows pueden ocupar el comando `pscp` en lugar de `scp,` el que se instala automáticamente junto con Putty.
+#### Opción 2.2: Vía Terminal con el comando SCP
 
-En los demás sistemas operativos los archivos y carpetas se pueden copiar desde y hacia el servidor utilizando la siguiente sintaxis:
+Los usuarios de Windows pueden ocupar el comando `pscp` en lugar de `scp,` el que se instala automáticamente junto con Putty, a menos que tengan alguna terminal que posea el comando `scp`. Los demás sistemas operativos pueden ocupar su terminal normal.
+
+Entonces, los archivos y carpetas se pueden copiar desde y hacia el servidor utilizando la siguiente sintaxis:
 ```bash
 scp   ruta_y_archivo_a_transferir    ruta_destino
 ```
@@ -102,11 +107,12 @@ scp  -r  ruta_y_carpeta_a_transferir    ruta_destino
 ```
 
 Para especificar rutas en el servidor debemos anteceder `grupoXX@codd.ing.puc.cl:`. Las rutas del servidor comienzan con `/home/grupoXX/....`. Podemos abreviar estas dos carpetas con `~`.
+
 Así, podríamos utilizar este comando de las siguientes formas:
 
 Archivo hacia el servidor:
 ```bash
-scp  /IIC2413/Proyecto/Entrega1/Informe.pdf  grupoXX@codd.ing.puc.cl:/home/grupoXX/Entrega1/
+scp  Escritorio/ProyectoDB/Entrega1/Informe.pdf  grupoXX@codd.ing.puc.cl:/home/grupoXX/Entrega1/
 ```
 Archivo desde el servidor:
 ```bash
