@@ -64,6 +64,32 @@ A continuación se presentan ambas opciones.
 
 ### Opción 1: Utilizar un Repositorio de Git
 
+Lo primero es crear un repositorio **privado** en Github. Con su plan gratuito podrán agregar hasta 3 colaboradores, lo que les permitirá trabajar sin problemas en grupos de 4. Si su grupo es de 5, una solución sería que pusheen dos personas con la misma cuenta.
+
+Ahora, se conectan al servidor y en la primera carpeta en que aparecen (es decir, su carpeta de usuario, donde se encuentra Sites) ejecutan el comando `git init` para que esta carpeta se convierta en un repositorio local.
+
+Luego, hay que decirle a este repositorio local que se tiene que sincronizar con el repositorio remoto privado que crearon en github. Para ello toman la URL de este último y ejecutan el siguiente comando:
+
+```bash
+git remote add origin https://github.com/<my-user>/<my-repo-name>
+```
+Para comprobar que se configuró correctamente ejecutan `git remote -v` y deberían verlo 2 veces.
+
+Ahora bien, cuando quieran hacer `git pull` o `git push` por primera vez, les pedirá que especifiquen a qué rama debe sincronizarse. La misma terminal les dirá el comando que deben ejecutar. En un principio la _branch_ por defecto es **master**.
+
+Cuando quieran añadir archivos, verán que hay un conjunto de archivos ocultos sin commitear. Les sugiero agregarlos a un archivo .`gitignore` para que no molesten. No los eliminen. Así, su `.gitignore` debería tener:
+```
+.bash_logout
+.bashrc
+.cache/
+.gitconfig
+.gitignore
+.profile
+.ssh/
+```
+
+Una vez que todo esté configurado, solo tienen que trabajar desde sus computadores y pushear sus cambios. El día de la entrega alguien debe conectarse al servidor y hacer `git pull`.
+
 ### Opción 2: No utilizar un repositorio
 
 Esta opción tiene la desventaja de que si 2 o más integrantes suben al servidor la carpeta completa del proyecto, sobrescribirán los cambios del otro y perderán el trabajo realizado. Si aún desean tomarla, deben tener una excelente coordinación.
