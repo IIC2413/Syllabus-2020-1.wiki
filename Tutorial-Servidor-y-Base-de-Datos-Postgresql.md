@@ -7,9 +7,9 @@
     * [Ruta de la aplicación web](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#ruta-de-la-aplicaci%C3%B3n-web-hosteada-en-el-servidor)
 
 * Subir archivos al servidor (**importante**)
-    * [Introducción al dilema](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#el-dilema)
-    * [Opción 1: Utilizar un repositorio de git](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#utilizar-un-repositorio-de-git)
-    * [Opción 2: No utilizar un repositorio](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#no-utilizar-un-repositorio)
+    * [Introducción](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#introducci%C3%B3n)
+    * [Opción 1: Utilizar un repositorio de git](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#opci%C3%B3n-1-utilizar-un-repositorio-de-git)
+    * [Opción 2: No utilizar un repositorio](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#opci%C3%B3n-2-no-utilizar-un-repositorio)
 
 * Base de Datos (Postgresql)
     * [Ingresar](https://github.com/IIC2413/Syllabus-2020-1/wiki/Tutorial-Servidor-y-Base-de-Datos-Postgresql#ingresar-al-dbms-postgres)
