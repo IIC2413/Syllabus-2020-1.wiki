@@ -177,3 +177,5 @@ Aquí es importante destacar un par de cosas:
 ``` SQL
 \COPY nombre_tabla(atributo2, atributo1, atributo3) from 'relative/path/to/file.csv' DELIMITER ',' CSV HEADER
 ```
+
+Si tienen más dudas, pueden consultar la [documentación oficial](https://www.postgresql.org/docs/10/index.html), y luego publicar en las Issues.
