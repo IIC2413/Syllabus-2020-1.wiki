@@ -1,5 +1,3 @@
-# Preparación Jupyter Notebooks
-
 En esta entrada en la wiki encontraran los pasos que deben seguir para poder correr Jupyter Notebooks en su computador!
 
 Tenemos dos opciones: instalar Jupyter Notebooks en nuestro computador o utilizar Google Colab, una plataforma online de Google que permite ejecutar Notebooks por internet.
