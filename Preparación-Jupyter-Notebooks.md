@@ -12,7 +12,7 @@ Pueden entrar a Google Colab a través de [este link](https://colab.research.goo
 
 Luego, verán una ventana similar a esta:
 
-![](https://i.ibb.co/gPSc6P0/Screenshot-20.png)
+![](https://i.ibb.co/WvPHyS1/Screenshot-19.png)
 
 Aquí saldrá una lista de todos los notebooks que hemos creado. Para crear uno nuevo, apretamos "New Notebook" en la parte inferior derecha.
 
@@ -60,7 +60,7 @@ Este comando inicia un servidor local de Jupyter Notebooks y abre su navegador c
 
 La interfaz inicial de Jupyter Notebooks se ve asi:
 
-![](https://i.ibb.co/WvPHyS1/Screenshot-19.png)
+![](https://i.ibb.co/gPSc6P0/Screenshot-20.png)
 
 Felicitaciones, ya tienes Jupyter Notebooks en tu computador! 
 
