@@ -90,6 +90,14 @@ Cuando quieran añadir archivos, verán que hay un conjunto de archivos ocultos 
 
 Una vez que todo esté configurado, solo tienen que trabajar desde sus computadores y pushear sus cambios. El día de la entrega alguien debe conectarse al servidor y hacer `git pull`.
 
+De esta forma, repositorios locales pueden haber muchos, como los computadores de cada integrante del grupo y como el servidor (sí, la carpeta en el servidor también es un repositorio local que se sincroniza al remoto de Github).
+
+Entonces, para subir una tarea, cualquier integrante del grupo puede hacer `add, commit, push` en su repositorio local y con eso sincronizan el remoto.
+Luego se conectan al servidor del curso (codd.ing.puc.cl) y hacen git pull (para sincronizarlo con el remoto) y listo.
+
+<img src="https://user-images.githubusercontent.com/37166300/77270495-dbf87000-6c8a-11ea-8efe-2dc411891157.png" width="580">
+
+
 ### Opción 2: No utilizar un repositorio
 
 Esta opción tiene la desventaja de que si 2 o más integrantes suben al servidor la carpeta completa del proyecto, sobrescribirán los cambios del otro y perderán el trabajo realizado. Si aún desean tomarla, deben tener una excelente coordinación.
