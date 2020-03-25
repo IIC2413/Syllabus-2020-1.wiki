@@ -16,3 +16,4 @@ A continuación, tutoriales que podrían ser útiles para el desarrollo de las c
 
 * [Instalación y Ejecución Jupyter Notebooks](https://github.com/IIC2413/Syllabus-2020-1/wiki/Preparaci%C3%B3n-Jupyter-Notebooks)
 
+* [Instalación Local de SQLite3](https://github.com/IIC2413/Syllabus-2020-1/wiki/Sistemas-de-Bases-de-Datos-y-Tutorial-de-SQLite3)
