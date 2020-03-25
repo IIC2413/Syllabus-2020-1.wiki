@@ -8,12 +8,11 @@ Bienvenido al Wiki del curso, aquí subiremos tutoriales que pueden servir para 
 
 <!--- [Tutorial Deploy a Heroku](https://github.com/IIC2413/Syllabus-2020-1/wiki/Deploy-a-Heroku) -->
 
-
-A continuación, tutoriales que podrían ser útiles para el desarrollo de las clases:
-
-[Instalación y Ejecución Jupyter Notebooks](https://github.com/IIC2413/Syllabus-2020-1/wiki/Preparaci%C3%B3n-Jupyter-Notebooks)
-
 <!--- [Tutorial Ejecutar Flask en Local](https://github.com/IIC2413/Syllabus-2020-1/wiki/Ejecutar-Flask-en-local) -->
 
 <!--- [Tutorial Subir y Ejecutar Procedimiento Almacenado en la BD](https://github.com/IIC2413/Syllabus-2020-1/wiki/Ejecutar-Procedimiento-Almacenado-en-la-BD) -->
+
+A continuación, tutoriales que podrían ser útiles para el desarrollo de las clases:
+
+* [Instalación y Ejecución Jupyter Notebooks](https://github.com/IIC2413/Syllabus-2020-1/wiki/Preparaci%C3%B3n-Jupyter-Notebooks)
 
