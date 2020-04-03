@@ -4,6 +4,8 @@ Bienvenido al Wiki del curso, aquí subiremos tutoriales que pueden servir para 
 
 * [Tutorial para subir archivos desde editor de texto](https://github.com/IIC2413/Syllabus-2020-1/wiki/Subir-archivos-directamente-desde-el-Editor-de-Texto) (Facilitar desarrollo, archivo de configuración listo para usar, etc.)
 
+* [Conexión PHP a Postgres](https://github.com/IIC2413/Syllabus-2020-1/wiki/Conexi%C3%B3n-a-Postgres-desde-PHP)
+
 <!--- [Tutorial Conexión Remota MongoDB y Pymongo](https://github.com/IIC2413/Syllabus-2020-1/wiki/Conexi%C3%B3n-Remota-MongoDB-y-PyMongo) -->
 
 <!--- [Tutorial Deploy a Heroku](https://github.com/IIC2413/Syllabus-2020-1/wiki/Deploy-a-Heroku) -->
