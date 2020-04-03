@@ -1,0 +1,1 @@
+## Para conectarse al servidor utilizando el cliente SSH llamado Putty,
