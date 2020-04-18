@@ -178,7 +178,7 @@ Se les pedirá una contraseña, que en principio es la misma que utilizaron para
 
 ### Cambio de clave Postgres
 
-Una vez dentro de la terminal de postgres, pueden ejecutar:
+Una vez dentro de la terminal de postgres, deben ejecutar:
 ``` SQL
 ALTER USER <grupoXX> ENCRYPTED PASSWORD 'newpassword';
 ```
