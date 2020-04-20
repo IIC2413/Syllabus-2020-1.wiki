@@ -13,11 +13,11 @@ END
 $$ language plpgsql
 ```
 ## Conectarse a la base de datos
-Para conectarse a la base de datos primero deben entrar por **ssh** a su servidor y comprobar que su archivo `proc1.sql` está ahí. Si usan el comando `ls` en el servidor deberían ser capaz de verlo. Luego vamos a utilizar una base de datos especial para los procedimientos almacenados. Estas bases de datos se llaman `grupoxxstored1` y `grupoxxstored2`. Entonces, cada integrante del `grupoxx` (donde xx es el número de grupo) puede acceder al servidor con el comando:
+Para conectarse a la base de datos primero deben entrar por **ssh** a su servidor y comprobar que su archivo `proc1.sql` está ahí. Si usan el comando `ls` en el servidor deberían ser capaz de verlo. Luego vamos a utilizar una base de datos especial para los procedimientos almacenados. Estas bases de datos se llaman `grupoXXstored1` y `grupoXXstored2`. Entonces, cada integrante del `grupoXX` (donde XX es el número de grupo) puede acceder al servidor con el comando:
 
 `psql grupoXXstoredY`
 
-donde XX es el número de grupo e Y puede ser 1 o 2. La base de datos 1 le corresponde al alumno con el apellido de más bajo orden lexicográfico.
+donde XX es el número de grupo e Y puede ser 1 o 2. La base de datos 1 le corresponde al alumno con el apellido de más bajo orden alfabético.
 
 ## Cargar y correr el procedimiento
 Para cargar el procedimiento basta con correr dentro de Postgres el comando:
