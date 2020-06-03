@@ -5,7 +5,7 @@ Para conectarse desde la terminal al servidor dispuesto por la universidad, real
 
 `mongo -u grupoXX -p grupoXX gray.ing.puc.cl/grupoXX`
 
-Es importante notar que pueden existir problemas si la conexión se realiza desde una red de eduroam.
+Los comandos que se pueden ejecutar desde la consola pueden encontrarlos en la [Documentación](https://docs.mongodb.com/manual/reference/method/). Ustedes necesitan solamente aquellos referentes a _Databases_ y a _Collections_.
 
 ## Desde Python con Pymongo
 Para realizar la conexión desde pymongo, ya sea en localhost o en un servidor externo, se debe hacer la conexión de la siguiente forma
@@ -17,3 +17,5 @@ uri = "mongodb://grupoXX:grupoXX@gray.ing.puc.cl/grupoXX"
 client = MongoClient(uri)
 db = client.get_database()
 ```
+
+Los métodos de esta librería los pueden encontrar en la [Documentación](https://pymongo.readthedocs.io/en/stable/tutorial.html)
