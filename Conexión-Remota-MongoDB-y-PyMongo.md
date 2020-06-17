@@ -12,7 +12,7 @@ Para realizar la conexión desde pymongo, ya sea en localhost o en un servidor e
 
 ```python
 from pymongo import MongoClient
-uri = "mongodb://grupoXX:grupoXX@gray.ing.puc.cl/grupoXX"
+uri = "mongodb://grupoXX:grupoXX@gray.ing.puc.cl/grupoXX?authSource=admin"
 # La uri 'estándar' es "mongodb://user:password@ip/database"
 client = MongoClient(uri)
 db = client.get_database()
