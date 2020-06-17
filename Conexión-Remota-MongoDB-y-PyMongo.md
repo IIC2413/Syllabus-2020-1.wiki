@@ -3,7 +3,7 @@ En este tutorial veremos como realizar la conexión de un grupo específico a un
 ## Desde Terminal
 Para conectarse desde la terminal al servidor dispuesto por la universidad, realizar el siguiente comando en cualquier consola bash con `mongo` instalado
 
-`mongo -u grupoXX -p grupoXX gray.ing.puc.cl/grupoXX`
+`mongo -u grupoXX -p grupoXX gray.ing.puc.cl/grupoXX --authenticationDatabase admin`
 
 Los comandos que se pueden ejecutar desde la consola pueden encontrarlos en la [Documentación](https://docs.mongodb.com/manual/reference/method/). Ustedes necesitan solamente aquellos referentes a _Databases_ y a _Collections_.
 
